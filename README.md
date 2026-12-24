@@ -4,7 +4,7 @@ TaskScope is a portable task manager for 64-bit Windows (x64). Inspect processes
 
 ## Install and run
 
-1. Open the [latest release](https://github.com/vibecoder859-stack/TaskScope/releases/latest) and download **TaskScope.exe** under **Assets**.
+1. [Download TaskScope.exe for Windows x64](https://github.com/vibecoder859-stack/TaskScope/releases/latest/download/TaskScope.exe). You can also find it under **Assets** on the [latest release page](https://github.com/vibecoder859-stack/TaskScope/releases/latest).
 2. Move the file to a folder you want to keep it in and double-click it. You can pin it to Start or the taskbar.
 
 The app is about 6.3 MiB. You only need the EXE. No installer, Rust toolchain or source download is required. To update, close TaskScope and replace the EXE. To uninstall, close it and delete the file.
