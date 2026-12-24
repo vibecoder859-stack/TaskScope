@@ -59,3 +59,8 @@ cargo +stable-x86_64-pc-windows-gnu test --release --locked
 ```
 
 The optional timing diagnostic runs with `cargo test --release --locked sampler_cost -- --ignored --nocapture`. Tests use live read-only data and simulated UI events. They do not terminate processes or change system settings. Sandboxed tests may see fewer processes and unavailable counters. Use a standard desktop session for a representative measurement.
+
+## Contributors
+
+- [vibecoder859-stack](https://github.com/vibecoder859-stack) — Project owner and maintainer.
+- **OpenAI Codex** (AI assistant) — Wrote installation and build instructions, ran the release build and tests, and published and verified the Windows executable for v0.1.0.
