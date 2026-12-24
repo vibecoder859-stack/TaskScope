@@ -1,0 +1,29 @@
+
+running 17 tests
+test actions::startup::tests::approval_preserves_family_and_clears_timestamp_on_enable ... ok
+test actions::tests::blocks_critical_and_self ... ok
+test actions::tests::children_first_skips_reused_pids_and_cycles ... ok
+test data::gpu::engine_identity ... ok
+test data::history::tests::counts_only_observed_intervals_and_keeps_exited_apps ... ok
+test data::history::tests::simultaneous_processes_share_peak_and_keep_unverified_actions_blocked ... ok
+test data::performance::tests::live_counters ... CPU, memory, disk, network, GPU: [Some(80.79269), Some(61.121155), Some(2850351.5), Some(9925.597), Some(33.822666)] (NVIDIA GeForce RTX 4050 Laptop GPU)
+ok
+test data::performance::tests::rolling_window_preserves_gaps ... ok
+test data::performance::tests::sampler_cost ... Processes 11.1751ms, history 79.9µs, graphs 3.0558ms, inventory 6.007ms
+Processes 4.9235ms, history 66.1µs, graphs 2.5498ms, inventory 2.1791ms
+Processes 4.913ms, history 59.6µs, graphs 2.5799ms, inventory 1.9966ms
+Processes 5.5651ms, history 54.4µs, graphs 2.6363ms, inventory 2.1417ms
+ok
+test data::processes::counters_match_independent_windows_queries ... ok
+test data::tests::live_inventory ... Services: 305 (None), startup: 16 ([]), sessions: 1 (None)
+ok
+test data::tests::live_snapshot_includes_this_process ... 199 processes, 102 with user data, 105 with command lines
+ok
+test ui::tests::all_tabs_render_at_minimum_size ... ok
+test ui::tests::process_cache_tracks_filter_sort_and_snapshot_changes ... ok
+test ui::tests::process_filter_and_numeric_sort ... ok
+test ui::tests::row_click_and_end_task_require_confirmation ... ok
+test ui::tests::unsafe_tree_has_no_confirmation_action ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.53s
+
